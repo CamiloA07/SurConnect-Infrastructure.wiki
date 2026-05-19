@@ -20,6 +20,9 @@ Al intentar abrir el Panel de Control con cempleado, aparece el mensaje:
 Póngase en contacto con el administrador del sistema."
 La GPO funciona correctamente impidiendo modificaciones al sistema.
 
+<img width="595" height="146" alt="image" src="https://github.com/user-attachments/assets/00e77324-fa13-4465-925c-a39e3b104740" />
+
+
 ### Restricción de instalación de software
 - cempleado: GPO Restriccion-Software aplicada con Allow en Apply Group Policy
 - csoporte: GPO Restriccion-Software con Deny en Apply Group Policy, quedando exento
