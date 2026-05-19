@@ -15,3 +15,4 @@
 9. [Retos y soluciones](Retos)
 10. [Uso de IA](IA)
 11. [Conclusiones y referencias](Conclusiones)
+12. [Integrantes](Integrantes)
