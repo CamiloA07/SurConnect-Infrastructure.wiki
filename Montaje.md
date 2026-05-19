@@ -87,6 +87,9 @@ la red de servidores. Permite administración remota gráfica del Windows Server
 | cempleado@dc.net | Camilo Empleado | Usuarios | Password2024! |
 | csoporte@dc.net | Carlos Soporte | Soporte | Password2024! |
 
+<img width="748" height="533" alt="image" src="https://github.com/user-attachments/assets/45d76f23-065a-40c8-98c9-f8eed8345f26" />
+
+
 ### GPOs configuradas
 | GPO | Configuración | Aplica a |
 |---|---|---|
