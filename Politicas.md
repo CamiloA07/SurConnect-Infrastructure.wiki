@@ -41,6 +41,9 @@ La GPO funciona correctamente impidiendo modificaciones al sistema.
 | cempleado | ❌ Denegado | "Windows no puede obtener acceso. No tiene permiso." |
 | csoporte | ✅ Permitido | Visualiza archivo software-prueba.txt |
 
+<img width="1015" height="933" alt="image" src="https://github.com/user-attachments/assets/da961dc8-05c4-489f-9773-66d9aaec72da" />
+
+
 ## Políticas de contraseña (Default Domain Policy)
 
 | Política | Configuración |
