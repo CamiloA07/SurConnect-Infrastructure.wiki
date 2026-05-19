@@ -35,27 +35,47 @@ El proceso de documentación permitió identificar y analizar los retos presenta
 durante el proyecto. La Wiki técnica sirve como referencia para futuras
 implementaciones y como evidencia del trabajo realizado.
 
+
+
 ## Referencias
 
-[1] Netgate. (2023). pfSense Documentation. 
-https://docs.netgate.com/pfsense/en/latest/
+[1] A. S. Tanenbaum y D. J. Wetherall, *Computer Networks*, 5th ed. 
+Upper Saddle River, NJ, USA: Pearson Education, 2011.
 
-[2] Microsoft. (2023). Active Directory Domain Services Overview. 
-https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+[2] W. Stallings, *Network Security Essentials: Applications and Standards*, 
+6th ed. Hoboken, NJ, USA: Pearson Education, 2017.
 
-[3] Apache Software Foundation. (2023). Apache HTTP Server Documentation. 
-https://httpd.apache.org/docs/
+[3] Netgate, "pfSense Documentation," Netgate, 2023. [En línea]. 
+Disponible en: https://docs.netgate.com/pfsense/en/latest/ 
+[Accedido: 18 may. 2026].
 
-[4] Squid-cache.org. (2023). Squid Proxy Server Documentation. 
-http://www.squid-cache.org/Doc/
+[4] Microsoft, "Active Directory Domain Services Overview," Microsoft Learn, 
+2023. [En línea]. 
+Disponible en: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview 
+[Accedido: 18 may. 2026].
 
-[5] Ubuntu. (2023). Ubuntu Server Guide - Networking. 
-https://ubuntu.com/server/docs/network-configuration
+[5] Apache Software Foundation, "Apache HTTP Server Documentation," 
+Apache, 2023. [En línea]. 
+Disponible en: https://httpd.apache.org/docs/ 
+[Accedido: 18 may. 2026].
 
-[6] Tanenbaum, A. S., & Wetherall, D. J. (2011). Computer Networks (5th ed.). 
-Pearson Education.
+[6] Squid-cache.org, "Squid Proxy Server Documentation," Squid, 2023. 
+[En línea]. Disponible en: http://www.squid-cache.org/Doc/ 
+[Accedido: 18 may. 2026].
 
-[7] Stallings, W. (2017). Network Security Essentials: Applications and Standards 
-(6th ed.). Pearson Education.
+[7] Canonical Ltd., "Ubuntu Server Guide - Network Configuration," 
+Ubuntu, 2023. [En línea]. 
+Disponible en: https://ubuntu.com/server/docs/network-configuration 
+[Accedido: 18 may. 2026].
 
-[8] Anthropic. (2024). Claude AI Assistant. https://claude.ai
+[8] Anthropic, "Claude AI Assistant," Anthropic, 2024. [En línea]. 
+Disponible en: https://claude.ai 
+[Accedido: 18 may. 2026].
+
+[9] Oracle, "Oracle VM VirtualBox User Manual," Oracle, 2023. [En línea]. 
+Disponible en: https://www.virtualbox.org/manual/ 
+[Accedido: 18 may. 2026].
+
+[10] Microsoft, "Group Policy Overview," Microsoft Learn, 2023. [En línea]. 
+Disponible en: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview 
+[Accedido: 18 may. 2026].
