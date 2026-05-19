@@ -55,6 +55,24 @@
 | Bloquear puertos no autorizados | Bloquear | TCP | LAN subnets | Any | 1-21 |
 | Permitir tráfico LAN a DMZ | Permitir | Any | LAN subnets | 172.16.128.18 | Any |
 
+
+
+
+<img width="1212" height="390" alt="image" src="https://github.com/user-attachments/assets/db2c976d-0901-4e6a-88b2-84451677aa75" />
+
+
+## Logs de Apache — Evidencia de accesos
+
+Los logs de Apache confirman el funcionamiento del servidor web.
+Se registran accesos desde 172.16.0.100 (PC-Usuario) hacia el servidor:
+
+- Código 200: Acceso exitoso a la página principal
+- Código 404: Archivo favicon.ico no encontrado (normal, no afecta funcionamiento)
+- Protocolo HTTP/1.1 desde Windows 10 (Edge/92.0)
+- Accesos registrados el 18 de mayo de 2026
+
+Los logs demuestran que el servidor web recibe y responde correctamente
+las peticiones desde la red LAN, cumpliendo el requerimiento R7.
 ## Conclusión
 El servidor web corporativo está correctamente configurado en la zona DMZ,
 accesible desde la LAN por HTTP y HTTPS, con filtrado de contenido web activo
