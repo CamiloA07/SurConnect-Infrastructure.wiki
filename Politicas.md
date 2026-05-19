@@ -14,6 +14,11 @@ Al intentar abrir el símbolo del sistema con cempleado, aparece el mensaje:
 "El administrador ha deshabilitado el símbolo del sistema"
 La GPO funciona correctamente impidiendo el acceso a herramientas de administración.
 
+
+<img width="990" height="521" alt="image" src="https://github.com/user-attachments/assets/a28d8f97-a1b6-4195-9a07-be35d2b3b054" />
+
+
+
 ### Panel de Control bloqueado (cempleado)
 Al intentar abrir el Panel de Control con cempleado, aparece el mensaje:
 "Esta operación ha sido cancelada debido a las restricciones especificadas para este equipo. 
