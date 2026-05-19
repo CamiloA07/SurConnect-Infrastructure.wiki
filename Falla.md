@@ -11,6 +11,10 @@ como evidencia de análisis de fallos en la infraestructura.
 - pfSense tampoco podía hacer ping al Ubuntu (100% packet loss)
 - El Ubuntu reportaba "La red es inaccesible" al intentar ping al gateway
 
+<img width="1022" height="818" alt="image" src="https://github.com/user-attachments/assets/d9253733-9c28-415b-8f27-9ac6fde8fbd5" />
+
+
+
 ## Diagnóstico
 
 ### Paso 1 - Verificar Apache
