@@ -38,6 +38,38 @@ Cada VM fue conectada a redes internas independientes para simular la segmentaci
 <img width="948" height="572" alt="image" src="https://github.com/user-attachments/assets/afdecb32-b5d0-48fa-9395-25cbd39c4378" />
 
 
+## Descripción de reglas de firewall
+
+**Anti-Lockout Rule:** Regla automática de pfSense que garantiza que el 
+administrador nunca pierda acceso al panel web (puertos 443 y 80). 
+No se puede eliminar.
+
+**Permitir LAN a servidor web DMZ:** Permite cualquier tráfico desde la 
+red LAN hacia el servidor web Ubuntu (172.16.128.18). Necesaria para que 
+los usuarios accedan al servidor web corporativo.
+
+**Default allow LAN to any rule:** Regla por defecto de pfSense que permite 
+todo el tráfico IPv4 desde la LAN hacia cualquier destino. 
+Garantiza conectividad general de los usuarios.
+
+**Default allow LAN IPv6 to any rule:** Igual que la anterior pero para 
+tráfico IPv6.
+
+**Permitir acceso web DMZ desde LAN:** Permite específicamente el puerto 443 
+(HTTPS) desde la LAN hacia el servidor web. Documenta explícitamente 
+el acceso seguro al servidor corporativo.
+
+**Bloquear puertos no autorizados (1-21):** Bloquea todos los puertos del 1 
+al 21 desde la LAN. Previene el uso de protocolos inseguros como FTP y Telnet 
+que transmiten datos en texto plano sin cifrado.
+
+**Permitir SSH a servidores:** Permite el puerto 22 (SSH) desde la LAN hacia 
+la red de servidores (172.16.128.0/28). Solo administradores pueden conectarse 
+remotamente por línea de comandos.
+
+**Permitir RDP a servidores:** Permite el puerto 3389 (RDP) desde la LAN hacia 
+la red de servidores. Permite administración remota gráfica del Windows Server.
+
 ## Configuración de Active Directory
 
 ### Dominio
