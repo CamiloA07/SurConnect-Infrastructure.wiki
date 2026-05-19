@@ -33,8 +33,8 @@ Cada VM fue conectada a redes internas independientes para simular la segmentaci
 - Permitir SSH (22) hacia red SERVIDORES
 - Permitir RDP (3389) hacia red SERVIDORES
 - Permitir tráfico LAN hacia servidor web DMZ
--Bloquear TeamViewer (5938)
--Bloquear AnyDesk (7070)
+- Bloquear TeamViewer (5938)
+- Bloquear AnyDesk (7070)
 
 
 <img width="938" height="631" alt="image" src="https://github.com/user-attachments/assets/4f5e037f-6295-4ff2-a8cd-4f70d1b1cfe4" />
