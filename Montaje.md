@@ -81,13 +81,17 @@ la red de servidores. Permite administración remota gráfica del Windows Server
   - Usuarios
   - Soporte
 
+<img width="748" height="533" alt="image" src="https://github.com/user-attachments/assets/45d76f23-065a-40c8-98c9-f8eed8345f26" />
+
+
 ### Usuarios creados
 | Usuario | Nombre | OU | Contraseña |
 |---|---|---|---|
 | cempleado@dc.net | Camilo Empleado | Usuarios | Password2024! |
 | csoporte@dc.net | Carlos Soporte | Soporte | Password2024! |
 
-<img width="748" height="533" alt="image" src="https://github.com/user-attachments/assets/45d76f23-065a-40c8-98c9-f8eed8345f26" />
+<img width="750" height="275" alt="image" src="https://github.com/user-attachments/assets/fba37fed-2c33-4bca-86b8-3fb3870ccd39" />
+<img width="750" height="461" alt="image" src="https://github.com/user-attachments/assets/72e3c1c5-6291-4c93-84ec-751ddd978a89" />
 
 
 ### GPOs configuradas
