@@ -1,7 +1,7 @@
 # Wiki - Proyecto Final: Infraestructura de Red SurConnect IT Solutions
 
 ## Integrantes
-- Camilo Empleado
+- Duvan Camilo Ayala Leon
 
 ## Tabla de contenido
 1. [Metodología](Metodologia)
