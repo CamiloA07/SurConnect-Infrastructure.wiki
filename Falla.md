@@ -47,6 +47,22 @@ Error de nomenclatura en la configuración de la red virtual de VirtualBox.
 El nombre de la red interna no coincidía entre pfSense y Ubuntu,
 causando que estuvieran en redes virtuales aisladas sin comunicación posible.
 
+
+## Análisis por capas del modelo TCP/IP
+
+| Capa | Problema identificado | Evidencia |
+|---|---|---|
+| Capa 1 - Acceso a red | Red virtual mal nombrada (red_dmz vs red-dmz) en VirtualBox. Sin conectividad física entre VMs | ping: Destination Host Unreachable |
+| Capa 2 - Internet | Ubuntu sin gateway configurado. No había ruta por defecto hacia pfSense | ip route show: sin entradas |
+| Capa 3 - Transporte | Apache escuchando correctamente en puertos 80 y 443, pero los paquetes no llegaban al host | systemctl status apache2: active running |
+| Capa 4 - Aplicación | ERR_CONNECTION_TIMED_OUT en el navegador como síntoma visible del problema de capas inferiores | Captura de pantalla del error en Edge |
+
+El problema se originó en la Capa 1 (nombre de red virtual incorrecto) y se manifestó
+en todas las capas superiores. La solución en Capa 1 y Capa 2 (corregir nombre de red
+y configurar gateway en netplan) resolvió automáticamente los problemas en capas superiores,
+confirmando que los problemas de red deben diagnosticarse de abajo hacia arriba en el modelo TCP/IP.
+
+
 ## Mejoras propuestas
 1. Implementar monitoreo con Nagios o Zabbix para detectar fallos automáticamente
 2. Configurar alertas por correo cuando un servidor deje de responder
