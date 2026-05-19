@@ -13,7 +13,7 @@ Cada VM fue conectada a redes internas independientes para simular la segmentaci
 | Ubuntu-Web | Ubuntu Server | red-dmz | 172.16.128.18 |
 | PC-Usuario | Windows 10 Pro | red-lan | DHCP |
 
-<img width="1204" height="981" alt="image" src="https://github.com/user-attachments/assets/027a6ac5-44e4-496d-85c7-00622299d7f7" />
+<img width="598" height="487" alt="image" src="https://github.com/user-attachments/assets/0f678c64-c5ae-4ab2-a59e-4906cd1472bd" />
 
 
 ## Configuración de pfSense
