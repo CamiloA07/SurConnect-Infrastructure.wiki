@@ -24,6 +24,9 @@ Cada VM fue conectada a redes internas independientes para simular la segmentaci
 - em2 → SERVIDORES (172.16.128.1/28)
 - em3 → DMZ (172.16.128.17/29)
 
+<img width="727" height="416" alt="image" src="https://github.com/user-attachments/assets/a11ca7e3-a569-4ec8-a498-43e3fd2ad506" />
+
+
 ### Reglas de firewall en LAN
 - Permitir HTTPS (443) desde LAN hacia 172.16.128.18
 - Bloquear puertos 1-21
