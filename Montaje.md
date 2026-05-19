@@ -101,6 +101,9 @@ la red de servidores. Permite administración remota gráfica del Windows Server
 | Default Domain Policy | Contraseña mínimo 10 caracteres, complejidad habilitada, bloqueo tras 3 intentos | Todo el dominio |
 | Restriccion-Software | Instalación de software restringida | cempleado (Allow), csoporte (Deny) |
 
+<img width="917" height="617" alt="image" src="https://github.com/user-attachments/assets/b3ec51fd-bf8c-4457-8b5d-28d666b92099" />
+
+
 ## Configuración del servidor web Ubuntu
 
 - Apache2 instalado y activo
