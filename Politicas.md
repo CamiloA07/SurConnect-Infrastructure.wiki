@@ -53,6 +53,24 @@ La GPO funciona correctamente impidiendo modificaciones al sistema.
 | Bloqueo de cuenta | Tras 3 intentos fallidos |
 | Cuenta invitado | Deshabilitada |
 
+## Desbloqueo de cuentas - Solo grupo Soporte
+
+Para garantizar que únicamente el grupo de soporte técnico pueda 
+desbloquear cuentas bloqueadas, se configuraron permisos delegados 
+en Active Directory:
+
+1. En Active Directory Users and Computers se activó Advanced Features
+2. Se abrieron las propiedades de la OU Usuarios
+3. En la pestaña Security → Advanced se agregó el usuario csoporte con:
+   - Allow: Reset password
+   - Allow: Read lockoutTime
+   - Allow: Write lockoutTime
+   - Applies to: Descendant User objects
+
+Esto garantiza que cuando un usuario sea bloqueado tras 3 intentos 
+fallidos, únicamente csoporte (soporte técnico) podrá desbloquear 
+la cuenta, cumpliendo completamente el requerimiento R5.
+
 ## Conclusión
 Las políticas de acceso por rol funcionan correctamente diferenciando los permisos 
 entre usuarios normales y usuarios de soporte técnico, cumpliendo el requerimiento R5.
