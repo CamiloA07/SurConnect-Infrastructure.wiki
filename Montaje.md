@@ -34,7 +34,8 @@ Cada VM fue conectada a redes internas independientes para simular la segmentaci
 - Permitir RDP (3389) hacia red SERVIDORES
 - Permitir tráfico LAN hacia servidor web DMZ
 
-<img width="948" height="572" alt="image" src="https://github.com/user-attachments/assets/a970d463-df9a-42ab-b29c-9d6131373867" />
+
+<img width="948" height="572" alt="image" src="https://github.com/user-attachments/assets/afdecb32-b5d0-48fa-9395-25cbd39c4378" />
 
 
 ## Configuración de Active Directory
