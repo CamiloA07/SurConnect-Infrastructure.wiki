@@ -66,16 +66,16 @@ Disponible en: https://httpd.apache.org/docs/
 [7] Canonical Ltd., "Ubuntu Server Guide - Network Configuration," 
 Ubuntu, 2023. [En línea]. 
 Disponible en: https://ubuntu.com/server/docs/network-configuration 
-[Accedido: 18 may. 2026].
+[Accedido: 17 may. 2026].
 
 [8] Anthropic, "Claude AI Assistant," Anthropic, 2024. [En línea]. 
 Disponible en: https://claude.ai 
-[Accedido: 18 may. 2026].
+[Accedido: 17 may. 2026].
 
 [9] Oracle, "Oracle VM VirtualBox User Manual," Oracle, 2023. [En línea]. 
 Disponible en: https://www.virtualbox.org/manual/ 
-[Accedido: 18 may. 2026].
+[Accedido: 16 may. 2026].
 
 [10] Microsoft, "Group Policy Overview," Microsoft Learn, 2023. [En línea]. 
 Disponible en: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview 
-[Accedido: 18 may. 2026].
+[Accedido: 16 may. 2026].
