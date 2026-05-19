@@ -33,9 +33,12 @@ Cada VM fue conectada a redes internas independientes para simular la segmentaci
 - Permitir SSH (22) hacia red SERVIDORES
 - Permitir RDP (3389) hacia red SERVIDORES
 - Permitir tráfico LAN hacia servidor web DMZ
+-Bloquear TeamViewer (5938)
+-Bloquear AnyDesk (7070)
 
 
-<img width="948" height="572" alt="image" src="https://github.com/user-attachments/assets/afdecb32-b5d0-48fa-9395-25cbd39c4378" />
+<img width="938" height="631" alt="image" src="https://github.com/user-attachments/assets/4f5e037f-6295-4ff2-a8cd-4f70d1b1cfe4" />
+
 
 
 ## Descripción de reglas de firewall
@@ -69,6 +72,16 @@ remotamente por línea de comandos.
 
 **Permitir RDP a servidores:** Permite el puerto 3389 (RDP) desde la LAN hacia 
 la red de servidores. Permite administración remota gráfica del Windows Server.
+
+**Bloquear TeamViewer (5938):** Bloquea el puerto 5938 usado por TeamViewer
+desde cualquier origen hacia cualquier destino. Garantiza que ningún usuario
+pueda usar TeamViewer como herramienta de acceso remoto no autorizado,
+cumpliendo la política de R2.
+
+**Bloquear AnyDesk (7070):** Bloquea el puerto 7070 usado por AnyDesk
+desde cualquier origen hacia cualquier destino. Garantiza que ningún usuario
+pueda usar AnyDesk como herramienta de acceso remoto no autorizado,
+cumpliendo la política de R2.
 
 ## Configuración de Active Directory
 
