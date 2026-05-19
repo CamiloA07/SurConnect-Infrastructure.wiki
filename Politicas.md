@@ -1,0 +1,45 @@
+# Validación de políticas de acceso por rol
+
+## Usuarios del dominio
+
+| Usuario | Rol | OU |
+|---|---|---|
+| cempleado@dc.net | Empleado normal | Usuarios |
+| csoporte@dc.net | Soporte técnico | Soporte |
+
+## Validación de GPOs
+
+### CMD bloqueado (cempleado)
+Al intentar abrir el símbolo del sistema con cempleado, aparece el mensaje:
+"El administrador ha deshabilitado el símbolo del sistema"
+La GPO funciona correctamente impidiendo el acceso a herramientas de administración.
+
+### Panel de Control bloqueado (cempleado)
+Al intentar abrir el Panel de Control con cempleado, aparece el mensaje:
+"Esta operación ha sido cancelada debido a las restricciones especificadas para este equipo. 
+Póngase en contacto con el administrador del sistema."
+La GPO funciona correctamente impidiendo modificaciones al sistema.
+
+### Restricción de instalación de software
+- cempleado: GPO Restriccion-Software aplicada con Allow en Apply Group Policy
+- csoporte: GPO Restriccion-Software con Deny en Apply Group Policy, quedando exento
+
+### Acceso al servidor SMB de software
+
+| Usuario | Acceso a \\172.16.128.2\Software | Resultado |
+|---|---|---|
+| cempleado | ❌ Denegado | "Windows no puede obtener acceso. No tiene permiso." |
+| csoporte | ✅ Permitido | Visualiza archivo software-prueba.txt |
+
+## Políticas de contraseña (Default Domain Policy)
+
+| Política | Configuración |
+|---|---|
+| Longitud mínima | 10 caracteres |
+| Complejidad | Habilitada |
+| Bloqueo de cuenta | Tras 3 intentos fallidos |
+| Cuenta invitado | Deshabilitada |
+
+## Conclusión
+Las políticas de acceso por rol funcionan correctamente diferenciando los permisos 
+entre usuarios normales y usuarios de soporte técnico, cumpliendo el requerimiento R5.
