@@ -18,6 +18,8 @@ controladas por pfSense como dispositivo central de control de acceso.
     ▼       ▼       ▼
   [LAN]  [SERVIDORES] [DMZ]
 
+
+
 Detalle de las Subredes
 A continuación se desglosa la distribución de la red de forma ordenada:
 
