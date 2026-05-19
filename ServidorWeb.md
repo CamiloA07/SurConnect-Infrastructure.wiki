@@ -57,10 +57,6 @@
 
 
 
-
-<img width="1212" height="390" alt="image" src="https://github.com/user-attachments/assets/db2c976d-0901-4e6a-88b2-84451677aa75" />
-
-
 ## Logs de Apache — Evidencia de accesos
 
 Los logs de Apache confirman el funcionamiento del servidor web.
@@ -73,6 +69,10 @@ Se registran accesos desde 172.16.0.100 (PC-Usuario) hacia el servidor:
 
 Los logs demuestran que el servidor web recibe y responde correctamente
 las peticiones desde la red LAN, cumpliendo el requerimiento R7.
+
+<img width="1212" height="390" alt="image" src="https://github.com/user-attachments/assets/db2c976d-0901-4e6a-88b2-84451677aa75" />
+
+
 ## Conclusión
 El servidor web corporativo está correctamente configurado en la zona DMZ,
 accesible desde la LAN por HTTP y HTTPS, con filtrado de contenido web activo
