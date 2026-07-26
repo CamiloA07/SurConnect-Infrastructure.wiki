@@ -16,3 +16,5 @@
 10. [Uso de IA](IA)
 11. [Conclusiones y referencias](Conclusiones)
 12. [Actas](Actas)
+13. [Integrantes](Integrantes)
+
